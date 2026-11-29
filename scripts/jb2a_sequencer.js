@@ -1869,6 +1869,61 @@ export async function jb2aFreeDatabase(prefix) {
             }
         }
     }
+    freeDatabase.floor_collapse = {
+        _template: "large",
+        endframe: {
+            rock: {
+                '001': {
+                    circle: {
+                        '2x2': {
+                            grey: `${prefix}/JB2A_DnD5e/Library/Generic/Traps/Floor_Collapse/001/Rock/Circle/Grey/Template_Circle_FloorCollapseRock_Instant_001_001_Grey_2x2_Endframe.webp`
+                        }
+                    },
+                    line: {
+                        '4x1': {
+                            grey: `${prefix}/JB2A_DnD5e/Library/Generic/Traps/Floor_Collapse/001/Rock/Line/Grey/Template_Line_FloorCollapseRock_Instant_001_001_Grey_4x1_Endframe.webp`
+                        },
+                        '4x2': {
+                            grey: `${prefix}/JB2A_DnD5e/Library/Generic/Traps/Floor_Collapse/001/Rock/Line/Grey/Template_Line_FloorCollapseRock_Instant_001_001_Grey_4x2_Endframe.webp`
+                        }
+                    },
+                    square: {
+                        '1x1': {
+                            grey: `${prefix}/JB2A_DnD5e/Library/Generic/Traps/Floor_Collapse/001/Rock/Square/Grey/Template_Square_FloorCollapseRock_Instant_001_001_Grey_1x1_Endframe.webp`
+                        },
+                        '2x2': {
+                            grey: `${prefix}/JB2A_DnD5e/Library/Generic/Traps/Floor_Collapse/001/Rock/Square/Grey/Template_Square_FloorCollapseRock_Instant_001_001_Grey_2x2_Endframe.webp`
+                        }
+                    }
+                }
+            }
+        },
+        rock: {
+            '001': {
+                circle: {
+                    '2x2': {
+                        grey: `${prefix}/JB2A_DnD5e/Library/Generic/Traps/Floor_Collapse/001/Rock/Circle/Grey/Template_Circle_FloorCollapseRock_Instant_001_001_Grey_2x2_700x700.webm`
+                    }
+                },
+                line: {
+                    '4x1': {
+                        grey: `${prefix}/JB2A_DnD5e/Library/Generic/Traps/Floor_Collapse/001/Rock/Line/Grey/Template_Line_FloorCollapseRock_Instant_001_001_Grey_4x1_1200x600.webm`
+                    },
+                    '4x2': {
+                        grey: `${prefix}/JB2A_DnD5e/Library/Generic/Traps/Floor_Collapse/001/Rock/Line/Grey/Template_Line_FloorCollapseRock_Instant_001_001_Grey_4x2_1200x800.webm`
+                    }
+                },
+                square: {
+                    '1x1': {
+                        grey: `${prefix}/JB2A_DnD5e/Library/Generic/Traps/Floor_Collapse/001/Rock/Square/Grey/Template_Square_FloorCollapseRock_Instant_001_001_Grey_1x1_600x600.webm`
+                    },
+                    '2x2': {
+                        grey: `${prefix}/JB2A_DnD5e/Library/Generic/Traps/Floor_Collapse/001/Rock/Square/Grey/Template_Square_FloorCollapseRock_Instant_001_001_Grey_2x2_800x800.webm`
+                    }
+                }
+            }
+        }
+    }
     freeDatabase.flurry_of_blows = {
         _template: 'melee',
         magical: {
@@ -3827,6 +3882,35 @@ export async function jb2aFreeDatabase(prefix) {
                         },
                         part03: {
                             blue: `${prefix}/JB2A_DnD5e/Library/Generic/On_Token/Cast/Initiate/002/Blue/OnToken_Cast_Initiate_InstantPart03_002_001_Blue_5x5_1000x1000.webm`
+                        }
+                    }
+                }
+            },
+            spellbook: {
+                _template: "large",
+                '001': {
+                    complete: {
+                        _markers: {
+                            loop: { start: 1000, end: 4000 }
+                        },
+                        open: {
+                            blue: [`${prefix}/JB2A_DnD5e/Library/Generic/On_Token/Cast/Spellbook/001/Blue/OnToken_Cast_Spellbook_Complete_001_001_Blue_3x3_600x600.webm`]
+                        },
+                        closed: {
+                            blue: [`${prefix}/JB2A_DnD5e/Library/Generic/On_Token/Cast/Spellbook/001/Blue/OnToken_Cast_Spellbook_Complete_001_002_Blue_3x3_600x600.webm`]
+                        }
+                    },
+                    loop: {
+                        open: {
+                            blue: [`${prefix}/JB2A_DnD5e/Library/Generic/On_Token/Cast/Spellbook/001/Blue/OnToken_Cast_Spellbook_Loop_001_001_Blue_3x3_600x600.webm`]
+                        },
+                        closed: {
+                            blue: [`${prefix}/JB2A_DnD5e/Library/Generic/On_Token/Cast/Spellbook/001/Blue/OnToken_Cast_Spellbook_Loop_001_002_Blue_3x3_600x600.webm`]
+                        }
+                    },
+                    instant: {
+                        open: {
+                            blue: [`${prefix}/JB2A_DnD5e/Library/Generic/On_Token/Cast/Spellbook/001/Blue/OnToken_Cast_Spellbook_Instant_001_001_Blue_3x3_600x600.webm`]
                         }
                     }
                 }
