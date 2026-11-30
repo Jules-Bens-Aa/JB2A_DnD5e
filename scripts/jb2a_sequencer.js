@@ -3894,23 +3894,23 @@ export async function jb2aFreeDatabase(prefix) {
                             loop: { start: 1000, end: 4000 }
                         },
                         open: {
-                            blue: [`${prefix}/JB2A_DnD5e/Library/Generic/On_Token/Cast/Spellbook/001/Blue/OnToken_Cast_Spellbook_Complete_001_001_Blue_3x3_600x600.webm`]
+                            blue: `${prefix}/JB2A_DnD5e/Library/Generic/On_Token/Cast/Spellbook/001/Blue/OnToken_Cast_Spellbook_Complete_001_001_Blue_3x3_600x600.webm`
                         },
                         closed: {
-                            blue: [`${prefix}/JB2A_DnD5e/Library/Generic/On_Token/Cast/Spellbook/001/Blue/OnToken_Cast_Spellbook_Complete_001_002_Blue_3x3_600x600.webm`]
+                            blue: `${prefix}/JB2A_DnD5e/Library/Generic/On_Token/Cast/Spellbook/001/Blue/OnToken_Cast_Spellbook_Complete_001_002_Blue_3x3_600x600.webm`
                         }
                     },
                     loop: {
                         open: {
-                            blue: [`${prefix}/JB2A_DnD5e/Library/Generic/On_Token/Cast/Spellbook/001/Blue/OnToken_Cast_Spellbook_Loop_001_001_Blue_3x3_600x600.webm`]
+                            blue: `${prefix}/JB2A_DnD5e/Library/Generic/On_Token/Cast/Spellbook/001/Blue/OnToken_Cast_Spellbook_Loop_001_001_Blue_3x3_600x600.webm`
                         },
                         closed: {
-                            blue: [`${prefix}/JB2A_DnD5e/Library/Generic/On_Token/Cast/Spellbook/001/Blue/OnToken_Cast_Spellbook_Loop_001_002_Blue_3x3_600x600.webm`]
+                            blue: `${prefix}/JB2A_DnD5e/Library/Generic/On_Token/Cast/Spellbook/001/Blue/OnToken_Cast_Spellbook_Loop_001_002_Blue_3x3_600x600.webm`
                         }
                     },
                     instant: {
                         open: {
-                            blue: [`${prefix}/JB2A_DnD5e/Library/Generic/On_Token/Cast/Spellbook/001/Blue/OnToken_Cast_Spellbook_Instant_001_001_Blue_3x3_600x600.webm`]
+                            blue: `${prefix}/JB2A_DnD5e/Library/Generic/On_Token/Cast/Spellbook/001/Blue/OnToken_Cast_Spellbook_Instant_001_001_Blue_3x3_600x600.webm`
                         }
                     }
                 }
